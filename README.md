@@ -14,7 +14,6 @@ High schooler from VA passionate about all things AI/ML, quantitative research, 
 
 🔭 &nbsp;I'm currently working on **AI-powered personal projects and agents**  
 🌱 &nbsp;I'm currently learning **CSS and advanced UI**  
-😄 &nbsp;Pronouns: **he/him**  
 ⚡ &nbsp;Fun fact: **I love playing table tennis!**
 
 ### 🛠️ Tech Stack
