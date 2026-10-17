@@ -10,10 +10,10 @@
 
 ### 🚀 About Me
 
-High schooler from VA passionate about all things AI/ML, quantitative research, and materials science!
+High schooler from VA passionate about all things AI/ML and materials science!
 
 🔭 &nbsp;I'm currently working on **AI-powered personal projects and agents**  
-🌱 &nbsp;I'm currently learning **CSS and advanced UI**  
+🌱 &nbsp;I'm currently learning **CSS and advanced UI/UX**  
 ⚡ &nbsp;Fun fact: **I love playing table tennis!**
 
 ### 🛠️ Tech Stack
